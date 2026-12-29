@@ -1,0 +1,4 @@
+[
+  {"version":1,"fields":{"units":{"type":"integer","required":true,"nullable":false},"ready":{"type":"boolean","required":true,"nullable":false}}},
+  {"version":2,"fields":{"units":{"type":"integer","required":true,"nullable":false},"ready":{"type":"boolean","required":true,"nullable":false},"tag":{"type":"string","required":false,"nullable":true}}}
+]
